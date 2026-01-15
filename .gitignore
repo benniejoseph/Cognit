@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+src-tauri/target/
+
+# ML Model cache (downloaded at runtime)
+src-tauri/.fastembed_cache/
+
+.env.local
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dev tools (large binaries)
+.dev_tools/
+
+# Tauri generated
+src-tauri/gen/
+
+# Rust
+*.pdb
